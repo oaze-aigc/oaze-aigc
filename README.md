@@ -87,6 +87,9 @@ Hi, I'm Xiaoyang (oaze-aigc), an AIGC creator from Wuhan, China. I build Agent S
 
 </details>
 
+[![留言板](https://img.shields.io/badge/留言板-Discussions-1f6feb?style=for-the-badge)](https://github.com/oaze-aigc/oaze-aigc/discussions)
+[![Star](https://img.shields.io/badge/觉得有用-点个%20Star-1f6feb?style=for-the-badge)](https://github.com/oaze-aigc?tab=repositories)
+
 *慢慢做，认真做* 🐑
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08112a,100:1f6feb&height=110&section=footer" width="100%" alt="蓝色波浪页脚" />
