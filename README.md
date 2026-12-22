@@ -79,6 +79,14 @@
 
 </div>
 
+### 🏙️ 3D 贡献日历
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/oaze-aigc/oaze-aigc/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D 贡献日历" width="100%" />
+
+</div>
+
 ### 💬 今日一句
 
 <div align="center">
