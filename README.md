@@ -1,10 +1,25 @@
 <div align="center">
 
-<img src="assets/v4/banner.png" alt="小羊的 AI 工作台" width="100%" />
+<img src="assets/v4/banner.gif" alt="小羊的 AI 工作台" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+SC&weight=600&size=26&duration=2600&pause=900&color=93C5FD&center=true&vCenter=true&width=700&lines=%E6%8A%8A%20AI%20%E5%8F%98%E6%88%90%E8%83%BD%E5%B9%B2%E6%B4%BB%E7%9A%84%E9%98%9F%E5%8F%8B%3BAgent%20Skills%20%C2%B7%20%E8%87%AA%E5%8A%A8%E5%8C%96%E8%BF%90%E8%90%A5%20%C2%B7%20AI%20%E8%A7%86%E9%A2%91%3B%E6%85%A2%E6%85%A2%E5%81%9A%EF%BC%8C%E8%AE%A4%E7%9C%9F%E5%81%9A" alt="把 AI 变成能干活的队友" />
 
 ![Followers](https://img.shields.io/github/followers/oaze-aigc?style=for-the-badge&color=1f6feb&label=Followers)
 ![Stars](https://img.shields.io/github/stars/oaze-aigc?style=for-the-badge&color=1f6feb&label=Stars)
 ![抖音](https://img.shields.io/badge/抖音-咩咩羊-1f6feb?style=for-the-badge&logo=tiktok&logoColor=white)
+![Wuhan](https://img.shields.io/badge/Wuhan-China-1f6feb?style=for-the-badge)
+![Views](https://komarev.com/ghpvc/?username=oaze-aigc&style=for-the-badge&color=1f6feb&label=Views)
+
+<img src="assets/v4/header-about.png" alt="关于小羊" width="100%" />
+
+</div>
+
+- 🐑 武汉 AIGC 创作者，抖音「咩咩羊」，蓝色小人是吉祥物，头上两个圈是小羊卷角
+- 🤖 探索 AI Agent / Skills 怎么真正接管重复工作：选题、写稿、排版、发布、生成视频
+- 🎬 也做 AI 视频和内容创作，相信先做出来，再慢慢变好
+- 🌱 这里公开构建，欢迎 Star、Fork 和提 Issue
+
+<div align="center">
 
 <img src="assets/v4/header-skills.png" alt="我的 Skills" width="100%" />
 
@@ -17,9 +32,28 @@
 <tr><td width="50%"><a href="https://github.com/oaze-aigc/voice-cloning-dubbing-skill"><img src="assets/v4/card-voice.png" width="100%" alt="voice-cloning-dubbing-skill" /></a></td><td width="50%"></td></tr>
 </table>
 
+<img src="https://skillicons.dev/icons?i=py,md,git,github,vscode,html,css,js&theme=dark" alt="技能图标" />
+
+![Muse](https://img.shields.io/badge/Muse-Agent-08112a?style=for-the-badge)
+![WeChat](https://img.shields.io/badge/WeChat-公众号-08112a?style=for-the-badge&logo=wechat&logoColor=white)
+![抖音](https://img.shields.io/badge/抖音-咩咩羊-08112a?style=for-the-badge&logo=tiktok&logoColor=white)
+
+<img src="assets/v4/header-now.png" alt="现在在忙什么" width="100%" />
+
+</div>
+
+- [x] 7 个 Skills 上架 GitHub，投稿 awesome-muse-skills 收录中
+- [ ] 把更多日常工作流做成可复用的 Agent Skills
+- [ ] AI 视频：从单条爆款到稳定更新的形式
+- [ ] 2026 年小目标：做出一个真正有人用的工具
+
+<div align="center">
+
 <img src="assets/v4/header-stats.png" alt="数据" width="100%" />
 
 ![GitHub 数据](https://github-readme-stats.vercel.app/api?username=oaze-aigc&show_icons=true&hide_border=true&locale=cn&bg_color=08112a&title_color=93c5fd&text_color=dbeafe&icon_color=3b82f6)
+![常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=oaze-aigc&layout=compact&hide_border=true&locale=cn&bg_color=08112a&title_color=93c5fd&text_color=dbeafe)
+
 ![连续贡献](https://streak-stats.demolab.com/?user=oaze-aigc&hide_border=true&locale=zh_Hans&background=08112a&stroke=3b82f6&ring=3b82f6&fire=93c5fd&currStreakLabel=93c5fd&sideLabels=dbeafe&dates=93c5fd&currStreakNum=ffffff&sideNums=ffffff)
 
 <picture>
@@ -28,6 +62,34 @@
   <img alt="贡献贪吃蛇" src="https://raw.githubusercontent.com/oaze-aigc/oaze-aigc/output/github-contribution-grid-snake.svg" />
 </picture>
 
+<img src="https://raw.githubusercontent.com/oaze-aigc/oaze-aigc/main/profile-3d-contrib/profile-night-view.svg" alt="3D 贡献日历" width="100%" />
+
+<img src="assets/v4/header-quote.png" alt="今日一句" width="100%" />
+
+![每日一句](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+<details>
+<summary>🌍 English</summary>
+
+<br/>
+
+Hi, I'm Xiaoyang (oaze-aigc), an AIGC creator from Wuhan, China. I build Agent Skills and automation workflows that turn AI into a teammate that actually gets work done. Slowly, but seriously. 🐑
+
+</details>
+
+<details>
+<summary>🎲 小花絮</summary>
+
+<br/>
+
+- 头像的蓝色小人会眨眼，不信你盯着看
+- 横幅的星星在闪，贪吃蛇每天凌晨来吃贡献格子
+- 整个主页是同一套深蓝设计：横幅、标题条、卡片、数据卡全统一
+
+</details>
+
 *慢慢做，认真做* 🐑
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08112a,100:1f6feb&height=110&section=footer" width="100%" alt="蓝色波浪页脚" />
 
 </div>
