@@ -24,35 +24,15 @@
 
 ### 🚀 代表项目
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+> **[📱 wechat-official-account-ops-skill](https://github.com/oaze-aigc/wechat-official-account-ops-skill)**
+>
+> Muse 全链路自动托管微信公众号 Skill：扫码接管、热点选题、原创写稿、授权配图、报纸感排版、定时群发。
+>
+> 触发词：「帮我托管微信公众号」 · 发表前管理员扫码确认，安全机制不绕过。
+>
+> ![Stars](https://img.shields.io/github/stars/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=1f6feb) ![Forks](https://img.shields.io/github/forks/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=8957e5) ![License](https://img.shields.io/github/license/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=07c160)
 
-**[📱 wechat-official-account-ops-skill](https://github.com/oaze-aigc/wechat-official-account-ops-skill)**
-
-Muse 全链路自动托管微信公众号 Skill：扫码接管、热点选题、原创写稿、授权配图、报纸感排版、定时群发。
-
-> 触发词：「帮我托管微信公众号」
-> 发表前管理员扫码确认，安全机制不绕过。
-
-![Stars](https://img.shields.io/github/stars/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=1f6feb)
-![Forks](https://img.shields.io/github/forks/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=8957e5)
-![License](https://img.shields.io/github/license/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=07c160)
-
-    </td>
-    <td width="50%" valign="top">
-
-**🧩 正在路上**
-
-- 更多可复用的 Agent Skills
-- AI 视频生成工作流沉淀
-- 内容自动化运营实验
-
-想法先做成能跑的东西，再写成别人也能用的工具。
-
-    </td>
-  </tr>
-</table>
+**🧩 正在路上**：更多可复用的 Agent Skills · AI 视频生成工作流沉淀 · 内容自动化运营实验。想法先做成能跑的东西，再写成别人也能用的工具。
 
 ### 🛠️ 我在玩的东西
 
