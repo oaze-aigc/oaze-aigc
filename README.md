@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/elysia/banner-v2.gif" alt="小羊的 AI 工作台" width="100%" />
+<img src="assets/elysia/banner-v3.gif" alt="小羊的 AI 工作台" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+SC&weight=600&size=26&duration=2600&pause=900&color=F9A8D4&center=true&vCenter=true&width=700&lines=%E6%8A%8A%20AI%20%E5%8F%98%E6%88%90%E8%83%BD%E5%B9%B2%E6%B4%BB%E7%9A%84%E9%98%9F%E5%8F%8B%3BAgent%20Skills%20%C2%B7%20%E8%87%AA%E5%8A%A8%E5%8C%96%E8%BF%90%E8%90%A5%20%C2%B7%20AI%20%E8%A7%86%E9%A2%91%3B%E6%85%A2%E6%85%A2%E5%81%9A%EF%BC%8C%E8%AE%A4%E7%9C%9F%E5%81%9A" alt="把 AI 变成能干活的队友" />
 
@@ -10,26 +10,26 @@
 ![Wuhan](https://img.shields.io/badge/Wuhan-China-1f6feb?style=for-the-badge)
 ![Views](https://komarev.com/ghpvc/?username=oaze-aigc&style=for-the-badge&color=ec4899&label=Views)
 
-<img src="assets/elysia/header-about-v2.png" alt="关于小羊" width="100%" />
+<img src="assets/elysia/header-about-v3.png" alt="关于小羊" width="100%" />
 
 </div>
 
-- 🐑 武汉 AIGC 创作者，抖音「咩咩羊」，爱莉希雅是吉祥物，头上两个圈是小羊卷角
+- 🐑 武汉 AIGC 创作者，抖音「咩咩羊」，爱莉希雅是吉祥物，爱莉希雅是吉祥物
 - 🤖 探索 AI Agent / Skills 怎么真正接管重复工作：选题、写稿、排版、发布、生成视频
 - 🎬 也做 AI 视频和内容创作，相信先做出来，再慢慢变好
 - 🌱 这里公开构建，欢迎 Star、Fork 和提 Issue
 
 <div align="center">
 
-<img src="assets/elysia/header-skills-v2.png" alt="我的 Skills" width="100%" />
+<img src="assets/elysia/header-skills-v3.png" alt="我的 Skills" width="100%" />
 
 把仓库链接发给你的 Muse，说一句「学这个 skill」就能装，点卡片进仓库。
 
 <table>
-<tr><td width="50%"><a href="https://github.com/oaze-aigc/wechat-official-account-ops-skill"><img src="assets/elysia/card-wechat-v2.png" width="100%" alt="wechat-official-account-ops-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/video-generation-skill"><img src="assets/elysia/card-video-v2.png" width="100%" alt="video-generation-skill" /></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/oaze-aigc/github-profile-diy-skill"><img src="assets/elysia/card-profile-v2.png" width="100%" alt="github-profile-diy-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/douyin-aigc-ops-skill"><img src="assets/elysia/card-douyin-v2.png" width="100%" alt="douyin-aigc-ops-skill" /></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/oaze-aigc/ai-street-photography-skill"><img src="assets/elysia/card-street-v2.png" width="100%" alt="ai-street-photography-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/wechat-clawbot-bridge-skill"><img src="assets/elysia/card-clawbot-v2.png" width="100%" alt="wechat-clawbot-bridge-skill" /></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/oaze-aigc/voice-cloning-dubbing-skill"><img src="assets/elysia/card-voice-v2.png" width="100%" alt="voice-cloning-dubbing-skill" /></a></td><td width="50%"></td></tr>
+<tr><td width="50%"><a href="https://github.com/oaze-aigc/wechat-official-account-ops-skill"><img src="assets/elysia/card-wechat-v3.png" width="100%" alt="wechat-official-account-ops-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/video-generation-skill"><img src="assets/elysia/card-video-v3.png" width="100%" alt="video-generation-skill" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/oaze-aigc/github-profile-diy-skill"><img src="assets/elysia/card-profile-v3.png" width="100%" alt="github-profile-diy-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/douyin-aigc-ops-skill"><img src="assets/elysia/card-douyin-v3.png" width="100%" alt="douyin-aigc-ops-skill" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/oaze-aigc/ai-street-photography-skill"><img src="assets/elysia/card-street-v3.png" width="100%" alt="ai-street-photography-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/wechat-clawbot-bridge-skill"><img src="assets/elysia/card-clawbot-v3.png" width="100%" alt="wechat-clawbot-bridge-skill" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/oaze-aigc/voice-cloning-dubbing-skill"><img src="assets/elysia/card-voice-v3.png" width="100%" alt="voice-cloning-dubbing-skill" /></a></td><td width="50%"></td></tr>
 </table>
 
 <img src="https://skillicons.dev/icons?i=py,md,git,github,vscode,html,css,js&theme=dark" alt="技能图标" />
@@ -38,7 +38,7 @@
 ![WeChat](https://img.shields.io/badge/WeChat-公众号-08112a?style=for-the-badge&logo=wechat&logoColor=white)
 ![抖音](https://img.shields.io/badge/抖音-咩咩羊-08112a?style=for-the-badge&logo=tiktok&logoColor=white)
 
-<img src="assets/elysia/header-now-v2.png" alt="现在在忙什么" width="100%" />
+<img src="assets/elysia/header-now-v3.png" alt="现在在忙什么" width="100%" />
 
 </div>
 
@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<img src="assets/elysia/header-stats-v2.png" alt="数据" width="100%" />
+<img src="assets/elysia/header-stats-v3.png" alt="数据" width="100%" />
 
 ![GitHub 数据](https://github-readme-stats.vercel.app/api?username=oaze-aigc&show_icons=true&hide_border=true&locale=cn&bg_color=1a0a26&title_color=f9a8d4&text_color=fdf2f8&icon_color=ec4899)
 
@@ -63,7 +63,7 @@
 
 <img src="https://raw.githubusercontent.com/oaze-aigc/oaze-aigc/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D 贡献日历" width="72%" />
 
-<img src="assets/elysia/header-quote-v2.png" alt="今日一句" width="100%" />
+<img src="assets/elysia/header-quote-v3.png" alt="今日一句" width="100%" />
 
 ![每日一句](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
