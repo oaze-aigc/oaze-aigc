@@ -29,6 +29,7 @@
 ### 🔭 现在在忙什么
 
 - [x] 公众号全链路托管 Skill 上架 GitHub
+- [x] 生成视频标准 Skill 上架 GitHub
 - [ ] 把更多日常工作流做成可复用的 Agent Skills
 - [ ] AI 视频：从单条爆款到稳定更新的形式
 - [ ] 2026 年小目标：做出一个真正有人用的工具
@@ -42,6 +43,12 @@
 > 触发词：「帮我托管微信公众号」 · 发表前管理员扫码确认，安全机制不绕过。
 >
 > ![Stars](https://img.shields.io/github/stars/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=1f6feb) ![Forks](https://img.shields.io/github/forks/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=8957e5) ![License](https://img.shields.io/github/license/oaze-aigc/wechat-official-account-ops-skill?style=flat-square&color=07c160)
+
+> **[🎬 video-generation-skill](https://github.com/oaze-aigc/video-generation-skill)**
+>
+> 生成视频标准 Skill：六段式提示词、分段生成、ffmpeg 拼接、抽帧验收。触发词：「帮我生成视频」。
+>
+> ![Stars](https://img.shields.io/github/stars/oaze-aigc/video-generation-skill?style=flat-square&color=1f6feb) ![License](https://img.shields.io/github/license/oaze-aigc/video-generation-skill?style=flat-square&color=07c160)
 
 ### 🛠️ 我在玩的东西
 
