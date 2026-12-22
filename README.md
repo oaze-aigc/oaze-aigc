@@ -50,6 +50,18 @@
 >
 > ![Stars](https://img.shields.io/github/stars/oaze-aigc/video-generation-skill?style=flat-square&color=1f6feb) ![License](https://img.shields.io/github/license/oaze-aigc/video-generation-skill?style=flat-square&color=07c160)
 
+### 🧩 我的 Skills
+
+| Skill | 触发词 | 干什么 |
+|---|---|---|
+| [📱 公众号托管](https://github.com/oaze-aigc/wechat-official-account-ops-skill) | 帮我托管微信公众号 | 选题、写稿、排版、定时群发全链路 |
+| [🎬 生成视频](https://github.com/oaze-aigc/video-generation-skill) | 帮我生成视频 | 六段式提示词、分段生成、抽帧验收 |
+| [💙 GitHub 主页 DIY](https://github.com/oaze-aigc/github-profile-diy-skill) | 帮我 DIY GitHub 主页 | 动态头像、贪吃蛇、3D 贡献日历 |
+| [🎵 抖音 AIGC 运营](https://github.com/oaze-aigc/douyin-aigc-ops-skill) | 帮我运营抖音 | 定位、选题、脚本、数据复盘 |
+| [📸 AI 真实感街拍](https://github.com/oaze-aigc/ai-street-photography-skill) | 帮我生成街拍 | 原相机质感、瑕疵感、去 AI 味 |
+| [💬 微信 ClawBot 桥接](https://github.com/oaze-aigc/wechat-clawbot-bridge-skill) | 帮我接微信 ClawBot | 把 Muse 接进个人微信 |
+| [🎙️ 克隆音色配音](https://github.com/oaze-aigc/voice-cloning-dubbing-skill) | 用克隆音色配音 | 样本克隆、先试听再批量配音 |
+
 ### 🛠️ 我在玩的东西
 
 <div align="center">
