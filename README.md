@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=Noto+Sans+SC&weight=600&size=26&duration=2600&pause=900&color=F9A8D4&center=true&vCenter=true&width=700&lines=%E6%8A%8A%20AI%20%E5%8F%98%E6%88%90%E8%83%BD%E5%B9%B2%E6%B4%BB%E7%9A%84%E9%98%9F%E5%8F%8B%3BAgent%20Skills%20%C2%B7%20%E8%87%AA%E5%8A%A8%E5%8C%96%E8%BF%90%E8%90%A5%20%C2%B7%20AI%20%E8%A7%86%E9%A2%91%3B%E6%85%A2%E6%85%A2%E5%81%9A%EF%BC%8C%E8%AE%A4%E7%9C%9F%E5%81%9A" alt="把 AI 变成能干活的队友" />
 
 ![Followers](https://img.shields.io/github/followers/oaze-aigc?style=for-the-badge&color=ec4899&label=Followers)
-![Stars](https://img.shields.io/github/stars/oaze-aigc?style=for-the-badge&color=ec4899&label=Stars)
+![Stars](https://img.shields.io/github/stars/oaze-aigc?style=for-the-badge&color=ec4899&label=Stars&cacheSeconds=3600)
 ![抖音](https://img.shields.io/badge/抖音-咩咩羊-1f6feb?style=for-the-badge&logo=tiktok&logoColor=white)
 ![Wuhan](https://img.shields.io/badge/Wuhan-China-1f6feb?style=for-the-badge)
 ![Views](https://komarev.com/ghpvc/?username=oaze-aigc&style=for-the-badge&color=ec4899&label=Views)
@@ -51,7 +51,7 @@
 
 <img src="assets/elysia/header-stats-v4.png" alt="数据" width="100%" />
 
-![GitHub 数据](https://github-readme-stats.vercel.app/api?username=oaze-aigc&show_icons=true&hide_border=true&locale=cn&bg_color=1a0a26&title_color=f9a8d4&text_color=fdf2f8&icon_color=ec4899)
+![GitHub 数据](https://github-readme-stats.vercel.app/api?username=oaze-aigc&show_icons=true&hide_border=true&locale=cn&bg_color=1a0a26&title_color=f9a8d4&text_color=fdf2f8&icon_color=ec4899&cache_seconds=3600)
 
 ![连续贡献](https://streak-stats.demolab.com/?user=oaze-aigc&hide_border=true&locale=zh_Hans&background=1a0a26&stroke=ec4899&ring=ec4899&fire=f9a8d4&currStreakLabel=f9a8d4&sideLabels=fdf2f8&dates=f9a8d4&currStreakNum=ffffff&sideNums=ffffff)
 
