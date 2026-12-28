@@ -9,12 +9,13 @@
 ![抖音](https://img.shields.io/badge/抖音-咩咩羊-1f6feb?style=for-the-badge&logo=tiktok&logoColor=white)
 ![Wuhan](https://img.shields.io/badge/Wuhan-China-1f6feb?style=for-the-badge)
 ![Views](https://komarev.com/ghpvc/?username=oaze-aigc&style=for-the-badge&color=ec4899&label=Views)
+[![Listed on SkillsLLM](https://skillsllm.com/badges/listed.svg?slug=wechat-official-account-ops-skill)](https://skillsllm.com/skill/wechat-official-account-ops-skill)
 
 <img src="assets/elysia/header-about-v4.png" alt="关于小羊" width="100%" />
 
 </div>
 
-- 🐑 武汉 AIGC 创作者，抖音「咩咩羊」，爱莉希雅是吉祥物，爱莉希雅是吉祥物
+- 🐑 武汉 AIGC 创作者，抖音「咩咩羊」，爱莉希雅是吉祥物
 - 🤖 探索 AI Agent / Skills 怎么真正接管重复工作：选题、写稿、排版、发布、生成视频
 - 🎬 也做 AI 视频和内容创作，相信先做出来，再慢慢变好
 - 🌱 这里公开构建，欢迎 Star、Fork 和提 Issue
@@ -25,11 +26,25 @@
 
 把仓库链接发给你的 Muse，说一句「学这个 skill」就能装，点卡片进仓库。
 
+🏆 **旗舰 Skill「微信公众号托管」已破百星**（110⭐ / 13 Fork，2026-12-28），已被 [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) 收录、[SkillsLLM](https://skillsllm.com/skill/wechat-official-account-ops-skill) Verified 收录。
+
+![公众号托管 Stars](https://img.shields.io/github/stars/oaze-aigc/wechat-official-account-ops-skill?style=for-the-badge&color=ec4899&label=公众号托管%20Stars&cacheSeconds=3600)
+![公众号托管 Forks](https://img.shields.io/github/forks/oaze-aigc/wechat-official-account-ops-skill?style=for-the-badge&color=ec4899&label=Forks&cacheSeconds=3600)
+
 <table>
 <tr><td width="50%"><a href="https://github.com/oaze-aigc/wechat-official-account-ops-skill"><img src="assets/elysia/card-wechat-v4.png" width="100%" alt="wechat-official-account-ops-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/video-generation-skill"><img src="assets/elysia/card-video-v4.png" width="100%" alt="video-generation-skill" /></a></td></tr>
 <tr><td width="50%"><a href="https://github.com/oaze-aigc/github-profile-diy-skill"><img src="assets/elysia/card-profile-v4.png" width="100%" alt="github-profile-diy-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/douyin-aigc-ops-skill"><img src="assets/elysia/card-douyin-v4.png" width="100%" alt="douyin-aigc-ops-skill" /></a></td></tr>
 <tr><td width="50%"><a href="https://github.com/oaze-aigc/ai-street-photography-skill"><img src="assets/elysia/card-street-v4.png" width="100%" alt="ai-street-photography-skill" /></a></td><td width="50%"><a href="https://github.com/oaze-aigc/wechat-clawbot-bridge-skill"><img src="assets/elysia/card-clawbot-v4.png" width="100%" alt="wechat-clawbot-bridge-skill" /></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/oaze-aigc/voice-cloning-dubbing-skill"><img src="assets/elysia/card-voice-v4.png" width="100%" alt="voice-cloning-dubbing-skill" /></a></td><td width="50%"></td></tr>
+<tr><td width="50%"><a href="https://github.com/oaze-aigc/voice-cloning-dubbing-skill"><img src="assets/elysia/card-voice-v4.png" width="100%" alt="voice-cloning-dubbing-skill" /></a></td><td width="50%" valign="middle">
+
+**✨ 更多 Skill**
+
+- 🎨 [design-director](https://github.com/oaze-aigc/design-director-skill) — 设计总监工作流
+- 🎙️ [text-to-voice-note](https://github.com/oaze-aigc/text-to-voice-note-skill) — 文字转语音条，安装即用
+- 📊 [quota-stats-dashboard](https://github.com/oaze-aigc/quota-stats-dashboard-skill) — 额度算力统计表
+- 📦 [全部仓库](https://github.com/oaze-aigc?tab=repositories) — 百个 Skill 计划进行中
+
+</td></tr>
 </table>
 
 <img src="https://skillicons.dev/icons?i=py,md,git,github,vscode,html,css,js&theme=dark" alt="技能图标" />
@@ -42,7 +57,9 @@
 
 </div>
 
-- [x] 7 个 Skills 上架 GitHub，投稿 awesome-muse-skills 收录中
+- [x] 旗舰「微信公众号托管」破百星（110⭐ / 13 Fork），SkillsLLM Verified 收录
+- [x] awesome-muse-skills 收录 PR 已合并 6 个（公众号 / 生成视频 / 主页 DIY / 抖音运营 / 街拍 / 克隆音色）
+- [ ] 百个 Skill 计划：已发布 58/100，每天 +10 串行上架中（共 88 个公开仓库）
 - [ ] 把更多日常工作流做成可复用的 Agent Skills
 - [ ] AI 视频：从单条爆款到稳定更新的形式
 - [ ] 2026 年小目标：做出一个真正有人用的工具
@@ -51,7 +68,7 @@
 
 <img src="assets/elysia/header-stats-v4.png" alt="数据" width="100%" />
 
-![GitHub 数据](https://github-readme-stats.vercel.app/api?username=oaze-aigc&show_icons=true&hide_border=true&locale=cn&bg_color=1a0a26&title_color=f9a8d4&text_color=fdf2f8&icon_color=ec4899&cache_seconds=3600)
+![GitHub 数据](https://github-readme-stats-sigma-five.vercel.app/api?username=oaze-aigc&show_icons=true&hide_border=true&locale=cn&bg_color=1a0a26&title_color=f9a8d4&text_color=fdf2f8&icon_color=ec4899&cache_seconds=3600)
 
 ![连续贡献](https://streak-stats.demolab.com/?user=oaze-aigc&hide_border=true&locale=zh_Hans&background=1a0a26&stroke=ec4899&ring=ec4899&fire=f9a8d4&currStreakLabel=f9a8d4&sideLabels=fdf2f8&dates=f9a8d4&currStreakNum=ffffff&sideNums=ffffff)
 
@@ -72,7 +89,7 @@
 
 <br/>
 
-Hi, I'm Xiaoyang (oaze-aigc), an AIGC creator from Wuhan, China. I build Agent Skills and automation workflows that turn AI into a teammate that actually gets work done. Slowly, but seriously. 🐑
+Hi, I'm Xiaoyang (oaze-aigc), an AIGC creator from Wuhan, China. I build Agent Skills and automation workflows that turn AI into a teammate that actually gets work done. My flagship WeChat Official Account ops skill just passed 100 GitHub stars (110⭐ / 13 forks), listed on awesome-muse-skills and SkillsLLM. Slowly, but seriously. 🐑
 
 </details>
 
